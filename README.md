@@ -33,9 +33,7 @@ UI/UX 디자인부터 실제 제품 구현까지,
 
 ## 🔗 Portfolio
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/YBcLGvMB0dIIQ6RCiDSIJ2/-PortFolio--SAN-KANG?node-id=0-1&t=SU0VlN2C8SwelQHS-1)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://san5an3an.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/YBcLGvMB0dIIQ6RCiDSIJ2/-PortFolio--SAN-KANG?node-id=0-1&t=SU0VlN2C8SwelQHS-1) [![Portfolio](https://img.shields.io/badge/Portfolio-Website-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://san5an3an.github.io)
 
 <br>
 
